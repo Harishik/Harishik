@@ -38,7 +38,7 @@ I build AI systems and engineering tools, and publish research on how models per
 
 <img src="assets/activity-replay.jpg" width="900" alt="A scanning light tracks weekly activity while a spacecraft collects active days across the public contribution calendar.">
 
-2025-12-21 to 2026-12-21 · **44 active days** · **383 public calendar contributions**.
+2025-12-21 to 2026-12-22 · **44 active days** · **383 public calendar contributions**.
 
 
 ## Recent public activity
@@ -48,7 +48,7 @@ I build AI systems and engineering tools, and publish research on how models per
 - [**solace**](https://github.com/Harishik/solace) — Pushed commits · 2026-11-22
 - [**clipstudio**](https://github.com/Harishik/clipstudio) — Pushed commits · 2026-11-21
 - [**clipstudio**](https://github.com/Harishik/clipstudio) — Pushed commits · 2026-11-21
-- [**clipstudio**](https://github.com/Harishik/clipstudio) — Pushed commits · 2026-11-21
+- [**defeat-cad**](https://github.com/Harishik/defeat-cad) — Pushed commits · 2026-11-20
 - [**defeat-cad**](https://github.com/Harishik/defeat-cad) — Pushed commits · 2026-11-20
 
 _Project media comes from the public repository documentation._
