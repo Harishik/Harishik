@@ -47,7 +47,6 @@ I build AI systems and engineering tools, and publish research on how models per
 
 - [**solace**](https://github.com/Harishik/solace) — Pushed commits · 2026-11-22
 - [**clipstudio**](https://github.com/Harishik/clipstudio) — Pushed commits · 2026-11-21
-- [**clipstudio**](https://github.com/Harishik/clipstudio) — Pushed commits · 2026-11-21
 - [**defeat-cad**](https://github.com/Harishik/defeat-cad) — Pushed commits · 2026-11-20
 - [**defeat-cad**](https://github.com/Harishik/defeat-cad) — Pushed commits · 2026-11-20
 
