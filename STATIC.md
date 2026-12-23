@@ -45,6 +45,6 @@ I build AI systems and engineering tools, and publish research on how models per
 
 <img src="assets/recent-activity.jpg" width="900" alt="An animated signal passes through the latest public repository events.">
 
-- [**solace**](https://github.com/Harishik/solace) — Pushed commits · 2026-11-22
+No recent public repository events in the available window.
 
 _Project media comes from the public repository documentation._
