@@ -38,7 +38,7 @@ I build AI systems and engineering tools, and publish research on how models per
 
 <img src="assets/activity-replay.jpg" width="900" alt="A scanning light tracks weekly activity while a spacecraft collects active days across the public contribution calendar.">
 
-2025-12-21 to 2026-12-25 · **44 active days** · **383 public calendar contributions**.
+2025-12-21 to 2026-12-26 · **44 active days** · **383 public calendar contributions**.
 
 
 ## Recent public activity
